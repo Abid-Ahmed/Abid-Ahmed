@@ -51,6 +51,6 @@
  * Polishing my skills 🌱 in **Competitive Programming**.
  
 ## Other Stuff
-  - :octocat: [My Resume](https://drive.google.com/file/d/1qM_v5ovdq6OzypoWIm_pIUkVS4E0f4nZ/view?usp=drive_link)
+  - :octocat: [My Resume](https://drive.google.com/file/d/1gDYPEJJ2XCb1Uv-4up9yns28YtkXThN4/view?usp=sharing)
 <img hight="400" width="500" alt="GIF" align="right" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/1936.gif">
  
